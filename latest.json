@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0",
+  "channel": "stable",
+  "released_at": "2026-11-28",
+  "notes": "First public preview of itzAnime.",
+  "assets": {
+    "windows": {
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v0.1.0/itzAnime-0.1.0-windows-setup.exe",
+      "sha256": ""
+    },
+    "linux": {
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v0.1.0/itzAnime-0.1.0-linux.AppImage",
+      "sha256": ""
+    },
+    "macos": {
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v0.1.0/itzAnime-0.1.0-macos.dmg",
+      "sha256": ""
+    }
+  }
+}
