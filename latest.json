@@ -1,19 +1,19 @@
 {
-  "version": "0.1.0",
+  "version": "2.0.0",
   "channel": "stable",
-  "released_at": "2026-11-28",
-  "notes": "First public preview of itzAnime.",
+  "released_at": "2026-11-29",
+  "notes": "إصدار سطح المكتب الجديد: واجهة WPF عربية أولاً، مشغّل مدمج بملء الشاشة، تبديل الترجمة والدبلجة، تحميلات وإعدادات متقدمة. نسخة محمولة لا تحتاج تثبيتاً.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v0.1.0/itzAnime-0.1.0-windows-setup.exe",
-      "sha256": ""
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.0.0/itzAnime-2.0.0-win-x64.zip",
+      "sha256": "6ABE55C46CDF2F71AFA12C89B91B52EBE34ED06FE4BD6200BA0604C804D323B6"
     },
     "linux": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v0.1.0/itzAnime-0.1.0-linux.AppImage",
+      "url": "",
       "sha256": ""
     },
     "macos": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v0.1.0/itzAnime-0.1.0-macos.dmg",
+      "url": "",
       "sha256": ""
     }
   }
