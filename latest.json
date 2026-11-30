@@ -1,12 +1,12 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "channel": "stable",
-  "released_at": "2026-11-29",
-  "notes": "إصدار سطح المكتب الجديد: واجهة WPF عربية أولاً، مشغّل مدمج بملء الشاشة، تبديل الترجمة والدبلجة، تحميلات وإعدادات متقدمة. نسخة محمولة لا تحتاج تثبيتاً.",
+  "released_at": "2026-11-30",
+  "notes": "تشغيل خارجي فقط بملف تنفيذي واحد، مكتبة وسجل وتنزيلات جديدة، وبحث أسرع. External-player playback in one portable exe, rebuilt library, history and downloads, and a faster search.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.0.0/itzAnime-2.0.0-win-x64.zip",
-      "sha256": "8684BF17D04DCF87FCA8D6917719B9D0AEDCCA1D590884DAD1CBBF5EC9D0CE2D"
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.1.0/itzAnime-2.1.0-win-x64.zip",
+      "sha256": "9AA88F1F823D84FF32839DD8D489DB535F6B3B328C9D11690DD0A4901E29A516"
     },
     "linux": {
       "url": "",
