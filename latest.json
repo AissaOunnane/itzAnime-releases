@@ -1,12 +1,12 @@
 {
-  "version": "2.2.1",
+  "version": "2.3.0",
   "channel": "stable",
   "released_at": "2026-12-01",
-  "notes": "إعدادات أبسط بلا خيارات مزوّد أو وضع متقدّم، وسجل مشاهدة لكل أنمي، وتبويبات مكتبة حقيقية، وتحديد كمشاهد على الكل أو نطاق مثل 1-10، 5، 16-100، وفصل إزالة التنزيل عن حذف الملف مع تأكيد، وتعليم الحلقة فوراً عند الفتح، وتحميل كسول للصور والحلقات، وترتيب بحث أدق، وإصلاح نوافذ الأوامر عند الدبلجة العربية.",
+  "notes": "كتالوج موحّد: كل أنمي بطاقة واحدة مهما تعدّدت مزوّداته، مع شارات صوت حقيقية (مدبلج/مترجم عربي وإنجليزي)، وقائمة حلقات كاملة يظهر فيها المتوفر بلون والمفقود بلون محايد، وتبديل صوت لا يعرض إلا المسارات الموجودة فعلاً، وتشغيل يذهب إلى المزوّد الصحيح لكل صوت. One catalog for every source: a single card per show across providers, real audio badges, the full episode list with missing dub episodes marked, audio switching limited to tracks that exist, and playback routed to the exact provider copy for the selected audio.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.2.1/itzAnime-2.2.1-win-x64.zip",
-      "sha256": "54A93C56C362076DDFC67DAD1A4FC22854E28AF91D38620241F43ABBA7C4B1C0"
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.3.0/itzAnime-2.3.0-win-x64.zip",
+      "sha256": "364555D94B9F77620722D4B27184B9177D9C308FFF3F6993D131B5CF3981A331"
     },
     "linux": {
       "url": "",
