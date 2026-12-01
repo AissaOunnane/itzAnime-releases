@@ -1,12 +1,12 @@
 {
-  "version": "2.3.1",
+  "version": "2.4.0",
   "channel": "stable",
   "released_at": "2026-12-01",
-  "notes": "إصلاحات الكرتون والملصقات والتوفّر: كرتون مثل Adventure Time وOlaf's Frozen Adventure يفتح صفحته الآن (TMDB) مع معرّف ثابت لكل موسم (adventuretime-s1، adventuretime-s2…)، وصفحة الموسم تشغّل من نسخة المزوّد التي تحوي العرض كاملاً بعد تقسيمها حسب الموسم المكتوب في عنوان الحلقة. الأعمال التي لا يعرفها الكتالوج مثل Overflow (Uncensored) تُحفظ وتفتح صفحاتها وحلقاتها وتشغيلها. الملصق نفسه على البطاقة وصفحة التفاصيل، ولغته تتبع العمل: كرتون مدبلج عربي فقط ← ملصق عربي، عمل مختلط ← لغة التطبيق، عمل إنجليزي مع ترجمة عربية ← الملصق الإنجليزي. لا مزيد من ادعاء دبلجة غير موجودة: مؤشرات HiAnime لكل بطاقة تُقرأ فعلياً، فالعمل الذي يملك ترجمة فقط لا يعرض دبلجة إنجليزية تفشل عند التشغيل، وقائمة الحلقات تعلّم الثغرات الحقيقية. التحميل ورسالة \"لا توجد حلقة بالخيار المحدد\" تظهران في بطاقة مركزة أنيقة داخل الصفحة بدلاً من سطر أسفل الصفحة. Cartoons now resolve on TMDB with a stable id per season, season pages slice whole-show provider copies by the season in each episode title, unknown titles such as Overflow (Uncensored) persist and open, one poster per show follows the language policy, HiAnime track ticks stop false dub claims, and loading/empty states use a centered card.",
+  "notes": "استكشاف لا ينتهي: كل الأقسام تُصفَّح من الخادم وتتحمّل أثناء التمرير، ويمكن تصفية النتائج بالوسم والسنة والاستوديو والنوع والتصنيف العمري حتى آخر عنوان. الوسوم أصبحت في كل بطاقة، والضغط على أي وسم يفتح صفحة تعرض كل العناوين التي تحمله. بحث بالفلاتر في البحث والاستكشاف، وتصنيف عمري (7+/13+/16+/18) على البطاقة وصفحة التفاصيل بتنسيق لوني واضح. مكتبة تلقائية: أي عمل تبدأ مشاهدته يضاف إلى «أشاهد الآن»، وعند إكمال آخر حلقة ينتقل إلى «مكتمل». الانتقال التلقائي للحلقة التالية بعد إغلاق المشغّل، مع خيار تجاوز حلقات الحشو وعلامة «حشو» على الحلقات. زر «فاجئني» يفتح عملاً عشوائياً حسب الفلاتر، وبطاقات وحلقات أكثر ثراءً: كل الوسوم بألوان مميزة، شارات الدبلجة والترجمة، التصنيف العمري، صورة مصغرة لكل حلقة. Explore now pages the whole catalogue, tags open their own pages, filters cover tag/year/studio/type/age with age ratings, an automatic Watching/Done library, auto-next with filler skipping, filler badges, Surprise me, and richer cards and episode tiles.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.3.1/itzAnime-2.3.1-win-x64.zip",
-      "sha256": "91EF106AA33B243DFC9BCCADA682CC096EFC98CE76725F66C7E29724EDF374BB"
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.4.0/itzAnime-2.4.0-win-x64.zip",
+      "sha256": "0DD9296BE8CB7906DC8CFD09F50A56E3110CB3E36D24A31F8118B841EF911FEF"
     },
     "linux": {
       "url": "",
