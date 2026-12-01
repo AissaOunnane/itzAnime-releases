@@ -1,12 +1,12 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "channel": "stable",
   "released_at": "2026-12-01",
-  "notes": "كتالوج موحّد: كل أنمي بطاقة واحدة مهما تعدّدت مزوّداته، مع شارات صوت حقيقية (مدبلج/مترجم عربي وإنجليزي)، وقائمة حلقات كاملة يظهر فيها المتوفر بلون والمفقود بلون محايد، وتبديل صوت لا يعرض إلا المسارات الموجودة فعلاً، وتشغيل يذهب إلى المزوّد الصحيح لكل صوت. One catalog for every source: a single card per show across providers, real audio badges, the full episode list with missing dub episodes marked, audio switching limited to tracks that exist, and playback routed to the exact provider copy for the selected audio.",
+  "notes": "إصلاحات الكرتون والملصقات والتوفّر: كرتون مثل Adventure Time وOlaf's Frozen Adventure يفتح صفحته الآن (TMDB) مع معرّف ثابت لكل موسم (adventuretime-s1، adventuretime-s2…)، وصفحة الموسم تشغّل من نسخة المزوّد التي تحوي العرض كاملاً بعد تقسيمها حسب الموسم المكتوب في عنوان الحلقة. الأعمال التي لا يعرفها الكتالوج مثل Overflow (Uncensored) تُحفظ وتفتح صفحاتها وحلقاتها وتشغيلها. الملصق نفسه على البطاقة وصفحة التفاصيل، ولغته تتبع العمل: كرتون مدبلج عربي فقط ← ملصق عربي، عمل مختلط ← لغة التطبيق، عمل إنجليزي مع ترجمة عربية ← الملصق الإنجليزي. لا مزيد من ادعاء دبلجة غير موجودة: مؤشرات HiAnime لكل بطاقة تُقرأ فعلياً، فالعمل الذي يملك ترجمة فقط لا يعرض دبلجة إنجليزية تفشل عند التشغيل، وقائمة الحلقات تعلّم الثغرات الحقيقية. التحميل ورسالة \"لا توجد حلقة بالخيار المحدد\" تظهران في بطاقة مركزة أنيقة داخل الصفحة بدلاً من سطر أسفل الصفحة. Cartoons now resolve on TMDB with a stable id per season, season pages slice whole-show provider copies by the season in each episode title, unknown titles such as Overflow (Uncensored) persist and open, one poster per show follows the language policy, HiAnime track ticks stop false dub claims, and loading/empty states use a centered card.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.3.0/itzAnime-2.3.0-win-x64.zip",
-      "sha256": "364555D94B9F77620722D4B27184B9177D9C308FFF3F6993D131B5CF3981A331"
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.3.1/itzAnime-2.3.1-win-x64.zip",
+      "sha256": "91EF106AA33B243DFC9BCCADA682CC096EFC98CE76725F66C7E29724EDF374BB"
     },
     "linux": {
       "url": "",
