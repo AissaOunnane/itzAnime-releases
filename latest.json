@@ -1,12 +1,12 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "channel": "stable",
-  "released_at": "2026-11-30",
-  "notes": "ØªØ´ØºÙŠÙ„ Ø®Ø§Ø±Ø¬ÙŠ ÙÙ‚Ø· Ø¨Ù…Ù„Ù ØªÙ†ÙÙŠØ°ÙŠ ÙˆØ§Ø­Ø¯ØŒ Ù…ÙƒØªØ¨Ø© ÙˆØ³Ø¬Ù„ ÙˆØªÙ†Ø²ÙŠÙ„Ø§Øª Ø¬Ø¯ÙŠØ¯Ø©ØŒ ÙˆØ¨Ø­Ø« Ø£Ø³Ø±Ø¹. External-player playback in one portable exe, rebuilt library, history and downloads, and a faster search.",
+  "released_at": "2026-12-01",
+  "notes": "بطاقة حلقات جديدة مع فحص توفر متسلسل واختيار الجودة قبل التشغيل، مكتبة بخانات اختيار، توجيه مزوّدين أدق لكل لغة، ونصوص وأيقونات عربية سليمة. Rebuilt episode cards with sequential availability checks and a quality picker, a checklist library dialog, sharper provider routing per audio language, and clean Arabic text and icons.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.1.0/itzAnime-2.1.0-win-x64.zip",
-      "sha256": "C7AFCE744C1D0658D94C1FA9105E2965E8486BF71777DDC12F19824353202690"
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.2.0/itzAnime-2.2.0-win-x64.zip",
+      "sha256": "4232A2BAA5A0F6DD24DB7A51176C322CAFB9EC549567FE78FBF5265C4D83B8BC"
     },
     "linux": {
       "url": "",
