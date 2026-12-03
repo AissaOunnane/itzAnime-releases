@@ -49,7 +49,7 @@ account by the app.
 
 Signing out stops cloud sync and leaves your local data untouched. To remove
 your cloud account data, contact the maintainer through
-<https://github.com/AissaOunnane/itzAnime-source/issues> and ask for deletion.
+<https://github.com/AissaOunnane/itzAnime-releases/issues> and ask for deletion.
 The profile, username claim and synced collections are removed; the Firebase
 Authentication record (email and provider link) is removed as part of the same
 request. Deletion requests are handled within 30 days.
@@ -77,4 +77,4 @@ release notes.
 ## Contact
 
 Questions or deletion requests:
-<https://github.com/AissaOunnane/itzAnime-source/issues>
+<https://github.com/AissaOunnane/itzAnime-releases/issues>

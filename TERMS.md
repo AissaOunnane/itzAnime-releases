@@ -46,4 +46,4 @@ use after a change means you accept the updated terms.
 
 ## Contact
 
-<https://github.com/AissaOunnane/itzAnime-source/issues>
+<https://github.com/AissaOunnane/itzAnime-releases/issues>
