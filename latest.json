@@ -6,7 +6,7 @@
   "assets": {
     "windows": {
       "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.13.0/itzAnime-2.13.0-win-x64.zip",
-      "sha256": "0E17F039F65FC6F0CCF7E0B89E8C5867A11B6E5487D4ECCF5718B38FA0E56F49"
+      "sha256": "0CB5507D6BA315D6437653514187E271558529654B01828CB6F62DFE2D3F7673"
     },
     "linux": {
       "url": "",
