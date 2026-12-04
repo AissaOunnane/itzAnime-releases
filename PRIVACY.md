@@ -77,4 +77,5 @@ release notes.
 ## Contact
 
 Questions or deletion requests:
-<https://github.com/AissaOunnane/itzAnime-releases/issues>
+<https://github.com/AissaOunnane/itzAnime-releases/issues> or
+<proissgamer21@gmail.com>
