@@ -1,12 +1,12 @@
 {
-  "version": "2.14.0",
+  "version": "2.14.1",
   "channel": "stable",
-  "released_at": "2026-12-04",
-  "notes": "أربعة أقسام في تطبيق واحد: itzAnime وitzManga وitzCartoon وitzCinema. itzManga قارئ فصول من 3asq، وitzCartoon كرتون من Stardima Kids، وitzCinema أفلام ومسلسلات أجنبية من Akwam بدون أنمي. كل قسم بلونه وذاكرته وبحثه الخاص، وصف «متابعة المشاهدة» يختفي عند فراغه.",
+  "released_at": "2026-12-05",
+  "notes": "تحديث 2.14.1: بيانات كرتون وسينما من IMDb لتحميل أسرع وتغطية أوسع، وبيانات مانجا من AniList مع فصول 3asq، وفلاتر تعمل في كل قسم.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.14.0/itzAnime-2.14.0-win-x64.zip",
-      "sha256": "BF14E036BE564BA63CD4066F1B43379BF73882FE2A0FD4E2D0404C6042B4B1AD"
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.14.1/itzAnime-2.14.1-win-x64.zip",
+      "sha256": "A5FAC5A84C7F1B2C6F85FF7806F7D503A87D19B1923F6B815802B45CF198DE41"
     },
     "linux": {
       "url": "",
