@@ -1,12 +1,12 @@
 {
-  "version": "2.15.0",
+  "version": "2.15.1",
   "channel": "stable",
   "released_at": "2026-12-05",
-  "notes": "تحديث 2.15.0: مكتبة وسجل وقوائم مستقلة لكل قسم، صفحة مميّزة للمانجا، فصول المانجا كالحلقات مع البحث وتعليم المقروء، زر إظهار/إخفاء التصفية، صفوف سينما حقيقية، ودعم MangaDex كمصدر قراءة إضافي.",
+  "notes": "تحديث 2.15.1: لون كل قسم يعمل فعليًا الآن ويتحوّل بسلاسة (أنمي أزرق، مانجا أحمر، كرتون أصفر، سينما بنفسجي)، وزر الأقسام أصبح أيقونة بجانب اسم التطبيق تفتح لوحة صغيرة وتنقلك بأنيميشن للأيقونة والصفحة.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.15.0/itzAnime-2.15.0-win-x64.zip",
-      "sha256": "B4AF7452D060798C21E287B6D8573D7D5455EA80BCECB8020BDCE6BDA313E824"
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.15.1/itzAnime-2.15.1-win-x64.zip",
+      "sha256": "91E9FCA41E7E09851DE4FF5C6956CD9A1C1432CAF44F10EF89BDB932999E45B1"
     },
     "linux": {
       "url": "",
