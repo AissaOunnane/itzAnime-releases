@@ -1,12 +1,12 @@
 {
-  "version": "2.17.0",
+  "version": "2.18.0",
   "channel": "stable",
-  "released_at": "2026-12-05",
-  "notes": "تحديث 2.17.0: صفحة فصول كاملة للمانجا بنطاقات من 50 فصلاً وبحث وتعليم الكل كمقروء وتنزيل الفصول كملفات CBZ. قارئ مانجا جديد بأدوات تختفي تلقائيًا، شريط تمرير في التذييل، صفحتان مزدوجتان، ملء العرض، اتجاه LTR/RTL، وتقريب بعجلة الفأرة. أضفنا بيانات OMDb (التصنيف العمري والجوائز) وبحث ترجمات OpenSubtitles، وأصلحنا تمرير عجلة الفأرة فوق صفوف المانجا.",
+  "released_at": "2026-12-06",
+  "notes": "تحديث 2.18.0: مانجا عربية وإنجليزية أوسع — أضفنا Mangarabi وMangatuk كقارئين يعملان بصمت خلف AniList دون تكرار البطاقات، ومانجا ديكس أصبح يفلتر اللغة ويعرض فقط الفصول التي صورها تعمل. أضفنا FaselHD كمصدر تشغيل ثانٍ لأفلام ومسلسلات وكرتون IMDb (بعد Akwam وStardima Kids) مع فك سكربتات 1vid وuqload وvidoba وvidmoly وmp4plus، وأصلحنا مطابقة رقم الحلقة داخل الموسم.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.17.0/itzAnime-2.17.0-win-x64.zip",
-      "sha256": "9B8C51D175B3708B02BE43660C9DC70B7A5AA3479DA771C4A543D441FD389A18"
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.18.0/itzAnime-2.18.0-win-x64.zip",
+      "sha256": "EFCDC25224C5EAD87A50BB7028BE8C856EEF4A9D91C9060D9FCB6A05902CC94F"
     },
     "linux": {
       "url": "",
