@@ -1,12 +1,12 @@
 {
-  "version": "2.18.0",
+  "version": "2.19.0",
   "channel": "stable",
   "released_at": "2026-12-06",
-  "notes": "تحديث 2.18.0: مانجا عربية وإنجليزية أوسع — أضفنا Mangarabi وMangatuk كقارئين يعملان بصمت خلف AniList دون تكرار البطاقات، ومانجا ديكس أصبح يفلتر اللغة ويعرض فقط الفصول التي صورها تعمل. أضفنا FaselHD كمصدر تشغيل ثانٍ لأفلام ومسلسلات وكرتون IMDb (بعد Akwam وStardima Kids) مع فك سكربتات 1vid وuqload وvidoba وvidmoly وmp4plus، وأصلحنا مطابقة رقم الحلقة داخل الموسم.",
+  "notes": "إصدار 2.19.0: السينما والكرتون يعملان الآن عبر كتالوج Akwam الدقيق (/movies و /series) بالإضافة إلى FaselHD وStardima Kids، لذلك عناوين مثل Breaking Bad وThe Last of Us وArcane تعمل بدل رسالة «غير متاح». تحميل صفحة العمل صار أسرع لأن IMDb وTMDB وOMDb تُجلب بالتوازي. بطاقات المانجا تعرض لغات القراءة المتاحة (عربي/إنجليزي) كشارات خضراء، وزر جديد لقلب ترتيب الفصول بين الأحدث والأقدم، و«اقرأ» يفتح قائمة الفصول عند عدم وجود تقدم محفوظ. القارئ: Ctrl + عجلة الفأرة يكبّر عمود القراءة العمودي، والتكبير في وضع الصفحات يثبت عند مؤشر الفأرة ويُعاد ضبطه عند تبديل الوضع، مع تلميح مناسب لكل وضع.",
   "assets": {
     "windows": {
-      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.18.0/itzAnime-2.18.0-win-x64.zip",
-      "sha256": "EFCDC25224C5EAD87A50BB7028BE8C856EEF4A9D91C9060D9FCB6A05902CC94F"
+      "url": "https://github.com/AissaOunnane/itzAnime-releases/releases/download/v2.19.0/itzAnime-2.19.0-win-x64.zip",
+      "sha256": "030E9DB9BABE104E435F3C75DE8988AE379B0E5B26E7B38518DD1D0A6BA1605C"
     },
     "linux": {
       "url": "",
